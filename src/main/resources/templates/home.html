@@ -1,0 +1,7 @@
+<!doctype html><html lang="vi" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{fragments/head :: head('Trang chủ')}"></head><body>
+<header th:replace="~{fragments/header :: header}"></header>
+<main class="home"><p class="eyebrow">IOTSTAR SHOP</p><h1>Chào mừng đến với IOTSTAR SHOP.</h1><p>Đăng nhập bằng username hoặc email để tiếp tục.</p>
+<p th:if="${currentUser != null}">Xin chào, <strong th:text="${currentUser.fullName}">bạn</strong>.</p>
+<a class="primary-link" th:if="${currentUser == null}" th:href="@{/login}">Đăng nhập</a>
+<a class="primary-link" th:if="${currentUser != null and currentUser.roleName == 'ADMIN'}" th:href="@{/dashboard}">Đến trang quản trị</a><a class="primary-link" th:if="${currentUser != null}" th:href="@{/products}">Xem sản phẩm</a></main>
+</body></html>

@@ -1,0 +1,4 @@
+<!doctype html><html lang="vi" xmlns:th="http://www.thymeleaf.org"><head th:replace="~{fragments/head :: head('Quản trị')}"></head><body>
+<header th:replace="~{fragments/header :: header}"></header>
+<main class="home"><p class="eyebrow">QUẢN TRỊ</p><h1>Chào mừng, <span th:text="${currentUser.fullName}">quản trị viên</span>.</h1><p>Trang này chỉ tài khoản ADMIN được truy cập.</p><div class="stat-grid"><div><strong th:text="${userCount}">0</strong><span>Người dùng</span></div><div><strong th:text="${productCount}">0</strong><span>Sản phẩm</span></div></div><p><a class="primary-link" th:href="@{/admin/users}">Quản lý người dùng</a> <a class="primary-link" th:href="@{/products}">Quản lý sản phẩm</a></p></main>
+</body></html>
