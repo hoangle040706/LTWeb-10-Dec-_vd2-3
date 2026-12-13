@@ -1,6 +1,7 @@
 package vn.iotstar.entity;
 
 import jakarta.persistence.*;
+import org.hibernate.annotations.Nationalized;
 import java.time.LocalDateTime;
 
 @Entity
@@ -16,6 +17,7 @@ public class User {
     private String images;
     @Column(nullable = false, length = 150)
     private String password;
+    @Nationalized
     @Column(nullable = false, length = 120)
     private String fullName;
     @Column(nullable = false)

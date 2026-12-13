@@ -1,6 +1,7 @@
 package vn.iotstar.product;
 
 import jakarta.persistence.*;
+import org.hibernate.annotations.Nationalized;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import vn.iotstar.entity.User;
@@ -9,7 +10,9 @@ import vn.iotstar.entity.User;
 @Table(name = "products")
 public class Product {
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY) private Long id;
+    @Nationalized
     @Column(nullable = false, length = 150) private String name;
+    @Nationalized
     @Column(length = 2000) private String description;
     @Column(nullable = false, precision = 12, scale = 2) private BigDecimal price;
     @Column(length = 500) private String imageUrl;
